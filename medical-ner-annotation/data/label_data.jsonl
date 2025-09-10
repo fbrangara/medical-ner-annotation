@@ -1,0 +1,20 @@
+{"id":161,"text":"Patient reports fever and headache for the past two days.","label":[[16,21,"Symptom"],[26,35,"Symptom"]],"Comments":[]}
+{"id":162,"text":"Prescribed 500mg Paracetamol twice daily.","label":[[17,29,"Medication"]],"Comments":[]}
+{"id":163,"text":"MRI scan showed a minor lesion in the liver.","label":[[0,8,"Test/Lab"],[24,31,"Disease"]],"Comments":[]}
+{"id":164,"text":"Patient diagnosed with Type 2 Diabetes.","label":[[23,38,"Disease"]],"Comments":[]}
+{"id":165,"text":"Recommended blood sugar and cholesterol tests.","label":[[12,23,"Test/Lab"],[28,45,"Test/Lab"]],"Comments":[]}
+{"id":166,"text":"Complains of chest pain and shortness of breath.","label":[[13,23,"Symptom"],[28,47,"Symptom"]],"Comments":[]}
+{"id":167,"text":"Administered 10mg Lisinopril for hypertension.","label":[[18,29,"Medication"],[33,45,"Disease"]],"Comments":[]}
+{"id":168,"text":"CT scan revealed a small nodule in the lung.","label":[[0,7,"Test/Lab"],[25,32,"Disease"]],"Comments":[]}
+{"id":169,"text":"Patient has a history of asthma and eczema.","label":[[25,32,"Disease"],[36,42,"Disease"]],"Comments":[]}
+{"id":170,"text":"Ordered complete blood count and liver function tests.","label":[[8,28,"Test/Lab"],[33,53,"Test/Lab"]],"Comments":[]}
+{"id":171,"text":"Experiencing nausea and abdominal cramps.","label":[[13,20,"Symptom"],[24,40,"Symptom"]],"Comments":[]}
+{"id":172,"text":"Prescribed Amoxicillin 250mg three times a day.","label":[[11,23,"Medication"]],"Comments":[]}
+{"id":173,"text":"Diagnosed with chronic kidney disease stage 2.","label":[[15,38,"Disease"]],"Comments":[]}
+{"id":174,"text":"Ultrasound of the abdomen showed gallstones.","label":[[0,11,"Test/Lab"],[33,43,"Disease"]],"Comments":[]}
+{"id":175,"text":"Patient reports fatigue and muscle weakness.","label":[[16,24,"Symptom"],[28,43,"Symptom"]],"Comments":[]}
+{"id":176,"text":"Administered insulin injection for elevated blood sugar.","label":[[13,20,"Medication"],[21,31,"Procedure"],[35,55,"Symptom"]],"Comments":[]}
+{"id":177,"text":"CT angiography indicated minor blockage in the coronary artery.","label":[[0,14,"Test/Lab"],[31,62,"Disease"]],"Comments":[]}
+{"id":178,"text":"Complains of dizziness and blurred vision.","label":[[13,23,"Symptom"],[27,41,"Symptom"]],"Comments":[]}
+{"id":179,"text":"Prescribed Ibuprofen 400mg for joint pain.","label":[[11,21,"Medication"],[31,41,"Symptom"]],"Comments":[]}
+{"id":180,"text":"Recommended ECG and echocardiogram for further evaluation.","label":[[12,16,"Test/Lab"],[20,35,"Test/Lab"]],"Comments":[]}

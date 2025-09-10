@@ -1,0 +1,31 @@
+📑 Annotation Guidelines
+
+**Objective:**
+Extract key medical entities from clinical text using sequence labeling (NER).
+
+**Entity Labels:**
+
+* **Disease (0, Red)** → Chronic or acute diseases (e.g., Diabetes, Hypertension).
+* **Symptom (1, Orange)** → Patient-reported or observed symptoms (e.g., fever, headache, cough).
+* **Medication (2, Blue)** → Prescribed drugs or treatments (e.g., Paracetamol, Ibuprofen).
+* **Test/Lab (3, Green)** → Diagnostic tests or lab investigations (e.g., MRI, blood test).
+* **Procedure (4, Purple)** → Medical or surgical procedures (e.g., surgery, physiotherapy).
+
+**Annotation Rules:**
+
+1. Highlight the **smallest span possible** (just the medical word/phrase).
+
+   * ✅ “fever” (correct)
+   * ❌ “reports fever and chills” (too long)
+2. If the same entity appears multiple times, label **each occurrence**.
+3. Do not label non-medical abbreviations (e.g., “Dr.”).
+4. Use consistent labels and colors.
+5. If unsure, leave unlabelled instead of guessing.
+
+**Examples:**
+
+* “Patient reports **fever** and **headache**.” → fever, headache = Symptom
+* “Prescribed **Paracetamol**.” → Paracetamol = Medication
+* “Scheduled for **MRI scan**.” → MRI scan = Test/Lab
+* “Diagnosed with **Diabetes Mellitus**.” → Diabetes Mellitus = Disease
+
